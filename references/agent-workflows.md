@@ -29,7 +29,7 @@ Python/Rust 论坛和 V2EX 的标准 HTTPS 主帖根链接可用 fetch，自动�
 
 小红书、微博公开索引结果的 `platform_item_type` 标明笔记/帖子链接、账号主页或其他页面，只是 URL 形态识别。用户要笔记/帖子内容时，账号主页不能充当正文证据；需要读取原文，受限时说明实际缺口。找作者时账号主页仍可使用。
 
-根据任务由 Agent 选择 `--platform wikipedia|stackexchange|arxiv|crossref|npm|crates|gitlab|europepmc|huggingface|openlibrary|datacite|zenodo|wikidata|nasa|federalregister|worldbank|usgs`，不让用户选择渠道。平台原生接口优先，失败或空结果才在既有预算内备用。语言、日期、范围不兼容时不静默删掉条件。`platforms` 离线列出原生/公开索引能力以及 agent-reach、yt-dlp、gh、agent-browser 是否在本机；存在不等于已配置或实测，不执行这些工具。
+根据任务由 Agent 选择 `--platform wikipedia|stackexchange|arxiv|crossref|npm|crates|nuget|gitlab|europepmc|huggingface|openlibrary|datacite|zenodo|wikidata|nasa|federalregister|worldbank|usgs`，不让用户选择渠道。平台原生接口优先，失败或空结果才在既有预算内备用。语言、日期、范围不兼容时不静默删掉条件。`platforms` 离线列出原生/公开索引能力以及 agent-reach、yt-dlp、gh、agent-browser 是否在本机；存在不等于已配置或实测，不执行这些工具。
 
 其他官方近期栏目可用 `--platform ndrc|miit|mee|mem|pbc|mofcom|csrc|ccgp|cas|cgs|xinhua`。能源局、统计局、公共资源平台的原近期列表可显式用 `--provider nea|nbs|ggzy`。香港政府公开数据近期更新用 `feed --source hk-data`，只覆盖该 RSS 窗口。本段所述原近期列表只对当前页面的标题做字面词筛选，不是全站或历史数据库；先用短关键词，未命中后按既有偏好搜索，不把空结果当没有文件。保留栏目显示日期；能源局首页部分条目无日期，不能从 URL 补造。需要正文、生效日期或统计口径时读取原文。
 

@@ -31,7 +31,7 @@ SEARCH = {
     'github': 'microsoft/markitdown', 'hackernews': 'SQLite',
     'wikipedia': '协调世界时', 'stackexchange': 'asyncio TaskGroup',
     'arxiv': 'retrieval augmented generation', 'crossref': 'deep learning Lecun',
-    'npm': 'typescript', 'crates': 'serde', 'gitlab': 'inkscape',
+    'npm': 'typescript', 'crates': 'serde', 'nuget': 'Newtonsoft.Json', 'gitlab': 'inkscape',
     'europepmc': 'protein structure prediction', 'huggingface': 'Qwen',
     'openlibrary': 'Pride and Prejudice', 'datacite': 'climate change',
     'zenodo': 'climate change', 'wikidata': 'Beijing', 'nasa': 'Artemis I launch',

@@ -15,7 +15,7 @@ STRATEGIES = ("smart", "quality", "balanced", "free")
 PLATFORMS = {"github": "github.com", "hackernews": "news.ycombinator.com", "zhihu": "zhihu.com",
              "xiaohongshu": "xiaohongshu.com", "weibo": "weibo.com", "wikipedia": "en.wikipedia.org",
              "stackexchange": "stackoverflow.com", "arxiv": "arxiv.org", "crossref": "doi.org",
-             "npm": "npmjs.com", "crates": "crates.io", "gitlab": "gitlab.com", "europepmc": "europepmc.org",
+             "npm": "npmjs.com", "crates": "crates.io", "nuget": "nuget.org", "gitlab": "gitlab.com", "europepmc": "europepmc.org",
              "huggingface": "huggingface.co", "openlibrary": "openlibrary.org", "datacite": "doi.org",
              "zenodo": "zenodo.org", "wikidata": "wikidata.org", "nasa": "images.nasa.gov",
              "federalregister": "federalregister.gov", "worldbank": "data.worldbank.org", "usgs": "earthquake.usgs.gov", "youtube": "youtube.com", "bilibili": "bilibili.com",

@@ -803,6 +803,36 @@ class Crates(OpenSource):
         return self.rows(raw, items, count)
 
 
+class NuGet(OpenSource):
+    name, label = "nuget", "NuGet .NET packages"
+    endpoint = "https://azuresearch-usnc.nuget.org/query"
+    sites = ("nuget.org",)
+    result_kind, search_scope = "package_metadata", "public_nuget_packages"
+    documentation_url = "https://learn.microsoft.com/nuget/api/search-query-service-resource"
+
+    def build_search(self, args):
+        self.check_site(args)
+        return {"q": args.query, "skip": 0, "take": args.count, "prerelease": "false", "semVerLevel": "2.0.0"}
+
+    def normalize(self, raw, count):
+        items = []
+        for item in record_array(raw, "data"):
+            package_id = item.get("id")
+            if not isinstance(package_id, str) or not package_id or len(package_id) > 128:
+                raise SearchError("invalid_response", "Invalid NuGet package id.")
+            if any(c in package_id for c in ('/', '\\', ' ')):
+                raise SearchError("invalid_response", "Invalid NuGet package id.")
+            version = item.get("version")
+            title = package_id + ("@" + version if isinstance(version, str) and version else "")
+            summary = item.get("description") or item.get("summary") or ""
+            if not isinstance(summary, str):
+                raise SearchError("invalid_response", "Invalid NuGet package description.")
+            items.append({**item, "title": title,
+                          "url": "https://www.nuget.org/packages/" + urllib.parse.quote(package_id, safe="."),
+                          "snippet": summary, "date_semantics": "registry_metadata_not_package_publication"})
+        return self.rows(raw, items, count)
+
+
 class GitLab(OpenSource):
     name, label = "gitlab", "GitLab.com public projects"
     endpoint = "https://gitlab.com/api/v4/projects"
@@ -1137,7 +1167,7 @@ class USGSEarthquakes(OpenSource):
         return self.rows(raw, items, count)
 
 
-OPEN_SOURCES = (Wikipedia(), StackExchange(), Arxiv(), Crossref(), Npm(), Crates(), GitLab(), EuropePMC(), HuggingFace(), OpenLibrary(), DataCite(), Zenodo(), Wikidata(), NasaMedia(), FederalRegister(), WorldBank(), USGSEarthquakes())
+OPEN_SOURCES = (Wikipedia(), StackExchange(), Arxiv(), Crossref(), Npm(), Crates(), NuGet(), GitLab(), EuropePMC(), HuggingFace(), OpenLibrary(), DataCite(), Zenodo(), Wikidata(), NasaMedia(), FederalRegister(), WorldBank(), USGSEarthquakes())
 
 from browser_search import Browser
 from content_sources import GovCN, CommunityReader, NDRCIndex, NationalStatisticsIndex, NationalEnergyIndex, MIITIndex, MEEIndex, MEMIndex, PBCIndex, GGZYIndex, MOFCOMIndex, CSRCIndex, CCGPIndex, CASIndex, CGSIndex, XinhuaIndex

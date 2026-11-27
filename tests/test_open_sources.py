@@ -29,13 +29,15 @@ NPM = {'objects': [{'package': {'name': '@example/tool', 'version': '1.2.0', 'de
                                'date': '2026-11-01'}, 'score': {'final': .9}}], 'total': 1}
 CRATES = {'crates': [{'name': 'example_tool', 'description': 'Example', 'max_version': '2.0.0-beta.1',
                       'max_stable_version': '1.9.0', 'updated_at': '2026-11-01'}], 'meta': {'total': 1}}
+NUGET = {'totalHits': 1, 'data': [{'id': 'Example.Package', 'version': '1.0.0', 'description': 'Example .NET package',
+                                   'title': 'Example.Package', 'totalDownloads': 100}]}
 GL = [{'path_with_namespace': 'example/tool', 'web_url': 'https://gitlab.com/example/tool',
        'description': 'Example', 'created_at': '2020-01-01', 'last_activity_at': '2026-11-01'}]
 EPMC = {'hitCount': 1, 'resultList': {'result': [{'source': 'MED', 'id': '123', 'title': 'Example',
          'firstPublicationDate': '2026-11-01', 'abstractText': '<p>Abstract only</p>'}]}}
 HF = [{'id': 'example/model', 'pipeline_tag': 'text-generation', 'gated': 'auto', 'private': False}]
 FIXTURES = {'wikipedia': WIKI, 'stackexchange': SE, 'arxiv': ATOM, 'crossref': CROSSREF,
-            'npm': NPM, 'crates': CRATES, 'gitlab': GL, 'europepmc': EPMC, 'huggingface': HF,
+            'npm': NPM, 'crates': CRATES, 'nuget': NUGET, 'gitlab': GL, 'europepmc': EPMC, 'huggingface': HF,
             'openlibrary': {'docs': [{'key':'/works/OL1W','title':'A book','author_name':['An author'],'first_publish_year':2020}]},
             'datacite': {'data': [{'attributes': {'doi':'10.1234/example','titles':[{'title':'Dataset'}],'publicationYear':2025}}]},
             'zenodo': {'hits': {'hits': [{'id':1,'metadata':{'title':'A dataset','description':'<p>Summary</p>','publication_date':'2025-01-01'}}]}},

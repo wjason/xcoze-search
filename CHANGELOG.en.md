@@ -2,6 +2,11 @@
 
 [简体中文](CHANGELOG.md) | **English**
 
+## Unreleased
+
+- Add NuGet public Search Query Service with `--platform nuget` for .NET package metadata.
+- Add GitHub issue templates for search failures, API key setup and new source proposals.
+
 ## v0.10.2 — 2026-11-22
 
 - Read one necessary published same-host PDF and one delegated example at most, without recursion and within shared reading, HTTP and time budgets.

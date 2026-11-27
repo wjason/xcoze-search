@@ -279,7 +279,7 @@ The following are research candidates, not a promise of support or availability.
 | [Gitee API](https://gitee.com/api/v5/swagger) | Planned |
 | [PyPI JSON / Simple](https://docs.pypi.org/api/) | Planned |
 | [Maven Central](https://central.sonatype.org/search/rest-api-guide/) | Planned |
-| [NuGet](https://learn.microsoft.com/en-us/nuget/api/search-query-service-resource) | Planned |
+| [NuGet](https://learn.microsoft.com/en-us/nuget/api/search-query-service-resource) | Supported · Adapter passed |
 | [Packagist](https://packagist.org/apidoc) | Planned |
 | [RubyGems](https://guides.rubygems.org/rubygems-org-api/) | Planned |
 | [Go module proxy](https://go.dev/ref/mod#module-proxy) | Planned |
