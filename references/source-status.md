@@ -277,10 +277,10 @@
 |---|---|
 | [Codeberg / Forgejo](https://codeberg.org/api/swagger) | 待支持 |
 | [Gitee API](https://gitee.com/api/v5/swagger) | 待支持 |
-| [PyPI JSON / Simple](https://docs.pypi.org/api/) | 待支持 |
+| [PyPI JSON / Simple](https://docs.pypi.org/api/) | 支持 · 精确包名查询 |
 | [Maven Central](https://central.sonatype.org/search/rest-api-guide/) | 待支持 |
 | [NuGet](https://learn.microsoft.com/en-us/nuget/api/search-query-service-resource) | 支持 · 适配通过 |
-| [Packagist](https://packagist.org/apidoc) | 待支持 |
+| [Packagist](https://packagist.org/apidoc) | 支持 · 适配通过 |
 | [RubyGems](https://guides.rubygems.org/rubygems-org-api/) | 待支持 |
 | [Go module proxy](https://go.dev/ref/mod#module-proxy) | 待支持 |
 | [Docker Hub](https://docs.docker.com/reference/api/hub/latest/) | 待支持 |

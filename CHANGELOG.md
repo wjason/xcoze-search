@@ -5,6 +5,7 @@
 ## Unreleased
 
 - 接入 NuGet 公开 Search Query Service，支持 `--platform nuget` 检索 .NET 软件包元数据；结果仅保留注册表摘要字段，不输出完整版本历史列表。
+- 接入 Packagist 公开搜索 API（`--platform packagist`）与 PyPI 精确包名 JSON 查询（`--platform pypi`，非关键词搜索）。
 - 新增 GitHub Issue 模板：搜索失败排错、API Key 配置、新搜索源建议（含鉴权方式说明）。
 
 ## v0.10.2 — 2026-11-22

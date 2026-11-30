@@ -50,6 +50,8 @@ python3 scripts/xcoze_search.py search 'asyncio TaskGroup' --platform stackexcha
 python3 scripts/xcoze_search.py search 'all:"retrieval augmented generation"' --platform arxiv --start-date 2026-01-01
 python3 scripts/xcoze_search.py search 'playwright' --platform npm
 python3 scripts/xcoze_search.py search 'tokio' --platform crates
+python3 scripts/xcoze_search.py search 'requests' --platform pypi
+python3 scripts/xcoze_search.py search 'symfony/http-foundation' --platform packagist
 python3 scripts/xcoze_search.py search 'Newtonsoft.Json' --platform nuget
 python3 scripts/xcoze_search.py search 'inkscape' --platform gitlab
 python3 scripts/xcoze_search.py search 'Qwen' --platform huggingface

@@ -31,13 +31,20 @@ CRATES = {'crates': [{'name': 'example_tool', 'description': 'Example', 'max_ver
                       'max_stable_version': '1.9.0', 'updated_at': '2026-11-01'}], 'meta': {'total': 1}}
 NUGET = {'totalHits': 1, 'data': [{'id': 'Example.Package', 'version': '1.0.0', 'description': 'Example .NET package',
                                    'title': 'Example.Package', 'totalDownloads': 100}]}
+PYPI = {'info': {'name': 'requests', 'version': '2.32.0', 'summary': 'HTTP library', 'author': 'Kenneth Reitz',
+                 'license': 'Apache-2.0', 'requires_python': '>=3.8', 'home_page': 'https://requests.readthedocs.io'},
+        'urls': [], 'releases': {'2.32.0': []}}
+PACKAGIST = {'results': [{'name': 'vendor/example', 'description': 'Example PHP package',
+                          'url': 'https://packagist.org/packages/vendor/example',
+                          'repository': 'https://github.com/example/pkg', 'downloads': 100, 'favers': 5}], 'total': 1}
 GL = [{'path_with_namespace': 'example/tool', 'web_url': 'https://gitlab.com/example/tool',
        'description': 'Example', 'created_at': '2020-01-01', 'last_activity_at': '2026-11-01'}]
 EPMC = {'hitCount': 1, 'resultList': {'result': [{'source': 'MED', 'id': '123', 'title': 'Example',
          'firstPublicationDate': '2026-11-01', 'abstractText': '<p>Abstract only</p>'}]}}
 HF = [{'id': 'example/model', 'pipeline_tag': 'text-generation', 'gated': 'auto', 'private': False}]
 FIXTURES = {'wikipedia': WIKI, 'stackexchange': SE, 'arxiv': ATOM, 'crossref': CROSSREF,
-            'npm': NPM, 'crates': CRATES, 'nuget': NUGET, 'gitlab': GL, 'europepmc': EPMC, 'huggingface': HF,
+            'npm': NPM, 'crates': CRATES, 'pypi': PYPI, 'packagist': PACKAGIST, 'nuget': NUGET, 'gitlab': GL,
+            'europepmc': EPMC, 'huggingface': HF,
             'openlibrary': {'docs': [{'key':'/works/OL1W','title':'A book','author_name':['An author'],'first_publish_year':2020}]},
             'datacite': {'data': [{'attributes': {'doi':'10.1234/example','titles':[{'title':'Dataset'}],'publicationYear':2025}}]},
             'zenodo': {'hits': {'hits': [{'id':1,'metadata':{'title':'A dataset','description':'<p>Summary</p>','publication_date':'2025-01-01'}}]}},
@@ -46,6 +53,10 @@ FIXTURES = {'wikipedia': WIKI, 'stackexchange': SE, 'arxiv': ATOM, 'crossref': C
             'federalregister': {'results':[{'title':'Rule','html_url':'https://www.federalregister.gov/documents/2025/01/01/example','publication_date':'2025-01-01','abstract':'Rule summary'}]},
             'worldbank': {'page_metadata':{},'observations':[{'indicator':{'id':'SP.POP.TOTL','value':'Population'},'country':{'id':'CN','value':'China'},'date':'2025','value':1}]},
             'usgs': {'features':[{'properties':{'title':'M 2.5 - Somewhere','url':'https://earthquake.usgs.gov/earthquakes/eventpage/example','time':1767225600000,'mag':2.5},'geometry':{'coordinates':[1,2,3]}}]}}
+
+
+def open_source_sample_query(provider_name):
+    return {'worldbank': 'CN,SP.POP.TOTL', 'usgs': '2.5,day', 'pypi': 'requests'}.get(provider_name, 'wind')
 
 
 class OpenSourceTests(unittest.TestCase):
@@ -64,7 +75,7 @@ class OpenSourceTests(unittest.TestCase):
                 raw = (json.dumps([raw['page_metadata'], raw['observations']]).encode() if provider.name == 'worldbank' else raw if isinstance(raw, bytes) else json.dumps(raw).encode())
                 transport = QueueTransport(raw)
                 with patch.object(x.urllib.request, 'build_opener', return_value=transport):
-                    output = x.run_search(args(provider=provider.name, query='CN,SP.POP.TOTL' if provider.name == 'worldbank' else '2.5,day' if provider.name == 'usgs' else 'wind'), {'providers': {}})
+                    output = x.run_search(args(provider=provider.name, query=open_source_sample_query(provider.name)), {'providers': {}})
                 self.assertTrue(output['ok'])
                 self.assertEqual(output['budget']['attempts'], 1)
                 row = output['results'][0]
@@ -77,7 +88,7 @@ class OpenSourceTests(unittest.TestCase):
         config = {'providers': {'deepseek': {'api_key': 'synthetic-only'}}}
         for provider in OPEN_SOURCES:
             for strategy in ('smart', 'free', 'balanced'):
-                route = x.plan(args(platform=provider.name, strategy=strategy, query='CN,SP.POP.TOTL' if provider.name == 'worldbank' else '2.5,day' if provider.name == 'usgs' else 'wind'), config, x.credential)
+                route = x.plan(args(platform=provider.name, strategy=strategy, query=open_source_sample_query(provider.name)), config, x.credential)
                 self.assertEqual(route['candidates'][0], provider.name)
                 self.assertFalse(route['complementary_search'])
                 if strategy == 'free': self.assertNotIn('deepseek', route['candidates'])
@@ -161,6 +172,24 @@ class OpenSourceTests(unittest.TestCase):
         title = provider.search_payload(args(query='Example paper about 10.1234/example'))
         self.assertIn('query.bibliographic', title)
 
+    def test_pypi_exact_name_only_and_omits_release_graph(self):
+        p = PUBLIC['pypi']
+        rows, meta = p.normalize(PYPI, 1)
+        self.assertEqual(rows[0]['url'], 'https://pypi.org/project/requests/')
+        self.assertNotIn('releases', meta['provider_metadata'])
+        self.assertEqual(meta['provider_metadata'], {'name': 'requests', 'version': '2.32.0'})
+        with self.assertRaises(x.SearchError) as caught:
+            p.search_payload(args(query='http client library'))
+        self.assertEqual(caught.exception.code, 'invalid_input')
+        req = p.build_request(p.search_payload(args(query='requests')), '', '0.0.0')
+        self.assertIn('/pypi/requests/json', req.full_url)
+
+    def test_packagist_search_keeps_vendor_package_url(self):
+        p = PUBLIC['packagist']
+        rows, _ = p.normalize(PACKAGIST, 3)
+        self.assertEqual(rows[0]['url'], 'https://packagist.org/packages/vendor/example')
+        self.assertIn('date_semantics', rows[0]['provider_fields'])
+
     def test_nuget_keeps_registry_fields_without_version_history(self):
         p = PUBLIC['nuget']
         rows, _ = p.normalize(NUGET, 3)
@@ -169,7 +198,7 @@ class OpenSourceTests(unittest.TestCase):
         self.assertEqual(p.search_payload(args(query='example', count=5))['prerelease'], 'false')
 
     def test_project_and_package_update_dates_are_not_article_dates(self):
-        for name in ('npm', 'crates', 'nuget', 'gitlab', 'huggingface'):
+        for name in ('npm', 'crates', 'pypi', 'packagist', 'nuget', 'gitlab', 'huggingface'):
             p = PUBLIC[name]; raw = FIXTURES[name]
             if name in ('gitlab', 'huggingface'): raw = p.decode_response(json.dumps(raw).encode())
             rows, _ = p.normalize(raw, 3)
