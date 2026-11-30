@@ -815,6 +815,8 @@ class NuGet(OpenSource):
         return {"q": args.query, "skip": 0, "take": args.count, "prerelease": "false", "semVerLevel": "2.0.0"}
 
     def normalize(self, raw, count):
+        keep = ("id", "version", "description", "summary", "totalDownloads", "verified",
+                "authors", "owners", "projectUrl", "licenseUrl", "tags", "packageTypes", "registration", "iconUrl")
         items = []
         for item in record_array(raw, "data"):
             package_id = item.get("id")
@@ -827,7 +829,8 @@ class NuGet(OpenSource):
             summary = item.get("description") or item.get("summary") or ""
             if not isinstance(summary, str):
                 raise SearchError("invalid_response", "Invalid NuGet package description.")
-            items.append({**item, "title": title,
+            slim = {k: item[k] for k in keep if k in item}
+            items.append({**slim, "title": title,
                           "url": "https://www.nuget.org/packages/" + urllib.parse.quote(package_id, safe="."),
                           "snippet": summary, "date_semantics": "registry_metadata_not_package_publication"})
         return self.rows(raw, items, count)

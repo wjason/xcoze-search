@@ -4,8 +4,8 @@
 
 ## Unreleased
 
-- 接入 NuGet 公开 Search Query Service，支持 `--platform nuget` 检索 .NET 软件包元数据。
-- 新增 GitHub Issue 模板：搜索失败排错、API Key 配置、新搜索源建议。
+- 接入 NuGet 公开 Search Query Service，支持 `--platform nuget` 检索 .NET 软件包元数据；结果仅保留注册表摘要字段，不输出完整版本历史列表。
+- 新增 GitHub Issue 模板：搜索失败排错、API Key 配置、新搜索源建议（含鉴权方式说明）。
 
 ## v0.10.2 — 2026-11-22
 

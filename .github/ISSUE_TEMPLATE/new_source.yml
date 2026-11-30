@@ -6,7 +6,9 @@ body:
   - type: markdown
     attributes:
       value: |
-        请附上官方文档链接与希望支持的能力。可先查阅开发计划是否已有同类候选。
+        请附上官方文档链接与希望支持的能力。可先查阅 [开发计划](https://github.com/wjason/xcoze-search/blob/main/TODO.md)。
+
+        **鉴权方式说明：**「免 Key 公开 API」指无需在 xcoze 配置个人 API Key，调用服务商文档写明的匿名公开端点（仍可能限流）；「用户自备 API Key」指需在本机 setup/环境变量中配置密钥（如 DeepSeek、Tavily）。
   - type: input
     id: name
     attributes:

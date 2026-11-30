@@ -161,8 +161,15 @@ class OpenSourceTests(unittest.TestCase):
         title = provider.search_payload(args(query='Example paper about 10.1234/example'))
         self.assertIn('query.bibliographic', title)
 
+    def test_nuget_keeps_registry_fields_without_version_history(self):
+        p = PUBLIC['nuget']
+        rows, _ = p.normalize(NUGET, 3)
+        self.assertEqual(rows[0]['url'], 'https://www.nuget.org/packages/Example.Package')
+        self.assertNotIn('versions', rows[0]['provider_fields'])
+        self.assertEqual(p.search_payload(args(query='example', count=5))['prerelease'], 'false')
+
     def test_project_and_package_update_dates_are_not_article_dates(self):
-        for name in ('npm', 'crates', 'gitlab', 'huggingface'):
+        for name in ('npm', 'crates', 'nuget', 'gitlab', 'huggingface'):
             p = PUBLIC[name]; raw = FIXTURES[name]
             if name in ('gitlab', 'huggingface'): raw = p.decode_response(json.dumps(raw).encode())
             rows, _ = p.normalize(raw, 3)
