@@ -1,0 +1,45 @@
+name: API Key 与配置
+description: 配置、迁移、doctor 验证或权限相关的问题
+title: "[config] "
+labels: ["configuration"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        不要在 Issue 中粘贴 API Key 或配置文件全文。说明服务名称与环境即可。
+  - type: dropdown
+    id: provider
+    attributes:
+      label: 相关服务
+      multiple: true
+      options:
+        - DeepSeek
+        - 腾讯元宝
+        - Tavily
+        - Exa（带 Key）
+        - Brave Search
+        - 博查
+        - 搜索偏好 / migrate-config
+        - 其他
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: 已尝试的步骤
+      description: 例如 setup、doctor、环境变量、迁移命令
+    validations:
+      required: true
+  - type: textarea
+    id: error
+    attributes:
+      label: 错误码或现象（脱敏）
+    validations:
+      required: true
+  - type: checkboxes
+    id: privacy
+    attributes:
+      label: 确认
+      options:
+        - label: 我未在正文中包含 API Key 或私密查询
+          required: true

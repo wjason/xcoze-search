@@ -277,10 +277,10 @@ The following are research candidates, not a promise of support or availability.
 |---|---|
 | [Codeberg / Forgejo](https://codeberg.org/api/swagger) | Planned |
 | [Gitee API](https://gitee.com/api/v5/swagger) | Planned |
-| [PyPI JSON / Simple](https://docs.pypi.org/api/) | Planned |
+| [PyPI JSON / Simple](https://docs.pypi.org/api/) | Supported · exact name lookup |
 | [Maven Central](https://central.sonatype.org/search/rest-api-guide/) | Planned |
-| [NuGet](https://learn.microsoft.com/en-us/nuget/api/search-query-service-resource) | Planned |
-| [Packagist](https://packagist.org/apidoc) | Planned |
+| [NuGet](https://learn.microsoft.com/en-us/nuget/api/search-query-service-resource) | Supported · Adapter passed |
+| [Packagist](https://packagist.org/apidoc) | Supported · Adapter passed |
 | [RubyGems](https://guides.rubygems.org/rubygems-org-api/) | Planned |
 | [Go module proxy](https://go.dev/ref/mod#module-proxy) | Planned |
 | [Docker Hub](https://docs.docker.com/reference/api/hub/latest/) | Planned |
