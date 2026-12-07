@@ -8,7 +8,7 @@ Each row describes a specific action. **Supported · Passed** means the live sam
 
 Historical full snapshot: 2026-11-05 19:22 (Beijing time). Account-specific details and credentials are not published. [Sanitized test results](../evaluations/reports/2026-11-05-source-status.json).
 
-Latest public check: 2026-11-30T22:03:18+08:00 · Samples expire after seven days. [Public snapshot](source-health.json).
+Latest public check: 2026-12-07T21:54:18+08:00 · Samples expire after seven days. [Public snapshot](source-health.json).
 
 [Latest scheduled checks](https://github.com/wjason/xcoze-search/actions/workflows/source-check.yml) · [November 9 local check](../evaluations/reports/2026-11-09-public-source-check.json). The tables below retain the full support snapshot, including browser and keyed actions.
 
@@ -20,113 +20,113 @@ Latest public check: 2026-11-30T22:03:18+08:00 · Samples expire after seven day
 
 | Source or action | Scope | Last checked | Status |
 |---|---|---|---|
-| Bing public RSS | Search results and source links | 2026-11-30 | Supported · Limited (irrelevant results) |
-| 360 public HTML search | Search results and source links | 2026-11-30 | Supported · Limited (access denied, HTTP 302) |
-| DuckDuckGo public HTML | Search results and source links | 2026-11-30 | Supported · Limited (access challenge, HTTP 202) |
-| Exa hosted MCP (keyless) | Search results and source links | 2026-11-30 | Supported · Passed |
-| Parallel Search MCP (anonymous) | Search results and source links | 2026-11-30 | Supported · Passed |
-| Official Sphinx documentation indexes | Official document navigation/index | 2026-11-30 | Supported · Passed |
-| MDN Web Docs public search | Search results and source links | 2026-11-30 | Supported · Passed |
-| Kubernetes and Rust official documentation indexes | Official document navigation/index | 2026-11-30 | Supported · Passed |
-| Go standard library package and symbol search | Search results and source links | 2026-11-30 | Supported · Passed |
-| CNINFO public disclosure search | Search results and source links | 2026-11-30 | Supported · Passed |
-| National Bureau of Statistics site search | Search results and source links | 2026-11-30 | Supported · Passed |
-| NEA published document and release archives | Finite archive / requested list page | 2026-11-30 | Supported · Passed |
-| Public trading notice search | Search results and source links | 2026-11-30 | Supported · Passed |
-| Southern Grid public procurement lists | Finite archive / requested list page | 2026-11-30 | Supported · Passed |
-| GitHub public repositories | Search results and source links | 2026-11-30 | Supported · Passed |
-| Hacker News / Algolia | Search results and source links | 2026-11-30 | Supported · Passed |
-| Wikipedia (English / Chinese) | Search results and source links | 2026-11-30 | Supported · Passed |
-| Stack Exchange questions | Search results and source links | 2026-11-30 | Supported · Passed |
-| arXiv preprints | Search results and source links | 2026-11-30 | Supported · Limited (request failed) |
-| Crossref DOI metadata | Search results and source links | 2026-11-30 | Supported · Passed |
-| npm public package registry | Search results and source links | 2026-11-30 | Supported · Passed |
-| crates.io Rust packages | Search results and source links | 2026-11-30 | Supported · Passed |
-| GitLab.com public projects | Search results and source links | 2026-11-30 | Supported · Passed |
-| Europe PMC literature | Search results and source links | 2026-11-30 | Supported · Passed |
-| Hugging Face public models | Search results and source links | 2026-11-30 | Supported · Passed |
-| Open Library books | Search results and source links | 2026-11-30 | Supported · Passed |
-| DataCite research records | Search results and source links | 2026-11-30 | Supported · Passed |
-| Zenodo research records | Search results and source links | 2026-11-30 | Supported · Passed |
-| Wikidata entities | Search results and source links | 2026-11-30 | Supported · Passed |
-| NASA Image and Video Library | Search results and source links | 2026-11-30 | Supported · Passed |
-| U.S. Federal Register | Search results and source links | 2026-11-30 | Supported · Passed |
-| World Bank indicators | Search results and source links | 2026-11-30 | Supported · Passed |
-| USGS recent earthquake feed | Search results and source links | 2026-11-30 | Supported · Passed |
-| China government latest policy | Search results and source links | 2026-11-30 | Supported · Passed |
-| NDRC notices | Search results and source links | 2026-11-30 | Supported · Passed |
-| National Bureau of Statistics releases | Search results and source links | 2026-11-30 | Supported · Passed |
-| National Energy Administration news | Search results and source links | 2026-11-30 | Supported · Passed |
-| Ministry of Industry and Information Technology notices | Search results and source links | 2026-11-30 | Supported · Passed |
-| Ministry of Ecology and Environment news | Search results and source links | 2026-11-30 | Supported · Passed |
-| Ministry of Emergency Management statistics | Search results and source links | 2026-11-30 | Supported · No hits |
-| People’s Bank of China statistics | Search results and source links | 2026-11-30 | Supported · Passed |
-| National Public Resource Trading Platform notices | Search results and source links | 2026-11-30 | Supported · No hits |
-| Ministry of Commerce news | Search results and source links | 2026-11-30 | Supported · Passed |
-| China Securities Regulatory Commission information | Search results and source links | 2026-11-30 | Supported · Passed |
-| China Government Procurement notices | Search results and source links | 2026-11-30 | Supported · Limited (access denied, HTTP 403) |
-| Chinese Academy of Sciences research news | Search results and source links | 2026-11-30 | Supported · Passed |
-| China Geological Survey news | Search results and source links | 2026-11-30 | Supported · Passed |
-| Xinhua news | Search results and source links | 2026-11-30 | Supported · Passed |
-| Southern Grid website keyword search | Search results and source links | 2026-11-30 | Supported · Limited (request failed) |
+| Bing public RSS | Search results and source links | 2026-12-07 | Supported · Limited (irrelevant results) |
+| 360 public HTML search | Search results and source links | 2026-12-07 | Supported · Limited (access denied, HTTP 302) |
+| DuckDuckGo public HTML | Search results and source links | 2026-12-07 | Supported · Limited (access challenge, HTTP 202) |
+| Exa hosted MCP (keyless) | Search results and source links | 2026-12-07 | Supported · Passed |
+| Parallel Search MCP (anonymous) | Search results and source links | 2026-12-07 | Supported · Passed |
+| Official Sphinx documentation indexes | Official document navigation/index | 2026-12-07 | Supported · Passed |
+| MDN Web Docs public search | Search results and source links | 2026-12-07 | Supported · Passed |
+| Kubernetes and Rust official documentation indexes | Official document navigation/index | 2026-12-07 | Supported · Passed |
+| Go standard library package and symbol search | Search results and source links | 2026-12-07 | Supported · Passed |
+| CNINFO public disclosure search | Search results and source links | 2026-12-07 | Supported · Passed |
+| National Bureau of Statistics site search | Search results and source links | 2026-12-07 | Supported · Passed |
+| NEA published document and release archives | Finite archive / requested list page | 2026-12-07 | Supported · Passed |
+| Public trading notice search | Search results and source links | 2026-12-07 | Supported · Passed |
+| Southern Grid public procurement lists | Finite archive / requested list page | 2026-12-07 | Supported · Passed |
+| GitHub public repositories | Search results and source links | 2026-12-07 | Supported · Passed |
+| Hacker News / Algolia | Search results and source links | 2026-12-07 | Supported · Passed |
+| Wikipedia (English / Chinese) | Search results and source links | 2026-12-07 | Supported · Passed |
+| Stack Exchange questions | Search results and source links | 2026-12-07 | Supported · Passed |
+| arXiv preprints | Search results and source links | 2026-12-07 | Supported · Passed |
+| Crossref DOI metadata | Search results and source links | 2026-12-07 | Supported · Limited (request failed) |
+| npm public package registry | Search results and source links | 2026-12-07 | Supported · Passed |
+| crates.io Rust packages | Search results and source links | 2026-12-07 | Supported · Passed |
+| GitLab.com public projects | Search results and source links | 2026-12-07 | Supported · Passed |
+| Europe PMC literature | Search results and source links | 2026-12-07 | Supported · Limited (request failed) |
+| Hugging Face public models | Search results and source links | 2026-12-07 | Supported · Passed |
+| Open Library books | Search results and source links | 2026-12-07 | Supported · Passed |
+| DataCite research records | Search results and source links | 2026-12-07 | Supported · Passed |
+| Zenodo research records | Search results and source links | 2026-12-07 | Supported · Passed |
+| Wikidata entities | Search results and source links | 2026-12-07 | Supported · Passed |
+| NASA Image and Video Library | Search results and source links | 2026-12-07 | Supported · Passed |
+| U.S. Federal Register | Search results and source links | 2026-12-07 | Supported · Passed |
+| World Bank indicators | Search results and source links | 2026-12-07 | Supported · Passed |
+| USGS recent earthquake feed | Search results and source links | 2026-12-07 | Supported · Passed |
+| China government latest policy | Search results and source links | 2026-12-07 | Supported · Passed |
+| NDRC notices | Search results and source links | 2026-12-07 | Supported · Passed |
+| National Bureau of Statistics releases | Search results and source links | 2026-12-07 | Supported · Passed |
+| National Energy Administration news | Search results and source links | 2026-12-07 | Supported · Passed |
+| Ministry of Industry and Information Technology notices | Search results and source links | 2026-12-07 | Supported · Passed |
+| Ministry of Ecology and Environment news | Search results and source links | 2026-12-07 | Supported · Passed |
+| Ministry of Emergency Management statistics | Search results and source links | 2026-12-07 | Supported · No hits |
+| People’s Bank of China statistics | Search results and source links | 2026-12-07 | Supported · Passed |
+| National Public Resource Trading Platform notices | Search results and source links | 2026-12-07 | Supported · No hits |
+| Ministry of Commerce news | Search results and source links | 2026-12-07 | Supported · Passed |
+| China Securities Regulatory Commission information | Search results and source links | 2026-12-07 | Supported · Passed |
+| China Government Procurement notices | Search results and source links | 2026-12-07 | Supported · Limited (access denied, HTTP 403) |
+| Chinese Academy of Sciences research news | Search results and source links | 2026-12-07 | Supported · Passed |
+| China Geological Survey news | Search results and source links | 2026-12-07 | Supported · Passed |
+| Xinhua news | Search results and source links | 2026-12-07 | Supported · Passed |
+| Southern Grid website keyword search | Search results and source links | 2026-12-07 | Supported · Limited (request failed) |
 
 ## Page and community reading
 
 | Source or action | Scope | Last checked | Status |
 |---|---|---|---|
-| Exa MCP page reading | Original or single-post reading | 2026-11-30 | Supported · Passed |
-| GitHub README | Original or single-post reading | 2026-11-30 | Supported · Passed |
-| Hacker News item | Original or single-post reading | 2026-11-30 | Supported · Passed |
-| Jina Reader | Original or single-post reading | 2026-11-30 | Supported · Passed |
-| Native official-site original reader | Original or single-post reading | 2026-11-30 | Supported · Passed |
-| Python community post | Original or single-post reading | 2026-11-30 | Supported · Passed |
-| Rust community post | Original or single-post reading | 2026-11-30 | Supported · Passed |
-| V2EX community post | Original or single-post reading | 2026-11-30 | Supported · Limited (content unavailable) |
+| Exa MCP page reading | Original or single-post reading | 2026-12-07 | Supported · Passed |
+| GitHub README | Original or single-post reading | 2026-12-07 | Supported · Passed |
+| Hacker News item | Original or single-post reading | 2026-12-07 | Supported · Passed |
+| Jina Reader | Original or single-post reading | 2026-12-07 | Supported · Passed |
+| Native official-site original reader | Original or single-post reading | 2026-12-07 | Supported · Passed |
+| Python community post | Original or single-post reading | 2026-12-07 | Supported · Passed |
+| Rust community post | Original or single-post reading | 2026-12-07 | Supported · Passed |
+| V2EX community post | Original or single-post reading | 2026-12-07 | Supported · Limited (content unavailable) |
 
 ## Feeds and snapshots
 
 | Source or action | Scope | Last checked | Status |
 |---|---|---|---|
-| China News Service latest RSS | Current feed window | 2026-11-30 | Supported · Passed |
-| China News Service finance RSS | Current feed window | 2026-11-30 | Supported · Passed |
-| DATA.GOV.HK updates RSS | Current feed window | 2026-11-30 | Supported · Passed |
-| BBC World RSS | Current feed window | 2026-11-30 | Supported · Passed |
-| China government latest policy | Current feed window | 2026-11-30 | Supported · Passed |
+| China News Service latest RSS | Current feed window | 2026-12-07 | Supported · Passed |
+| China News Service finance RSS | Current feed window | 2026-12-07 | Supported · Passed |
+| DATA.GOV.HK updates RSS | Current feed window | 2026-12-07 | Supported · Passed |
+| BBC World RSS | Current feed window | 2026-12-07 | Supported · Passed |
+| China government latest policy | Current feed window | 2026-12-07 | Supported · Passed |
 
 ## Community trends
 
 | Source or action | Scope | Last checked | Status |
 |---|---|---|---|
-| Bilibili public hotwords | Public trending snapshot | 2026-11-30 | Supported · Passed |
-| Zhihu public hot list | Public trending snapshot | 2026-11-30 | Supported · Passed |
-| V2EX public hot topics | Public trending snapshot | 2026-11-30 | Supported · Passed |
+| Bilibili public hotwords | Public trending snapshot | 2026-12-07 | Supported · Passed |
+| Zhihu public hot list | Public trending snapshot | 2026-12-07 | Supported · Passed |
+| V2EX public hot topics | Public trending snapshot | 2026-12-07 | Supported · Passed |
 
 ## Site-scoped web search
 
 | Source or action | Scope | Last checked | Status |
 |---|---|---|---|
-| zhihu (`zhihu.com`) | Public site index | 2026-11-30 | Supported · Passed |
-| xiaohongshu (`xiaohongshu.com`) | Public site index | 2026-11-30 | Supported · Passed |
-| weibo (`weibo.com`) | Public site index | 2026-11-30 | Supported · Passed |
-| youtube (`youtube.com`) | Public site index | 2026-11-30 | Supported · Passed |
-| bilibili (`bilibili.com`) | Public site index | 2026-11-30 | Supported · Passed |
-| reddit (`reddit.com`) | Public site index | 2026-11-30 | Supported · Passed |
-| twitter (`x.com`) | Public site index | 2026-11-30 | Supported · No hits |
-| v2ex (`v2ex.com`) | Public site index | 2026-11-30 | Supported · Passed |
-| douban (`douban.com`) | Public site index | 2026-11-30 | Supported · Passed |
-| china-data (`data.stats.gov.cn`) | Public site index | 2026-11-30 | Supported · Passed |
-| cma-data (`data.cma.cn`) | Public site index | 2026-11-30 | Supported · Passed |
-| china-weather (`weather.com.cn`) | Public site index | 2026-11-30 | Supported · Passed |
-| sse (`sse.com.cn`) | Public site index | 2026-11-30 | Supported · Passed |
-| szse (`szse.cn`) | Public site index | 2026-11-30 | Supported · Passed |
-| bse (`bse.cn`) | Public site index | 2026-11-30 | Supported · Passed |
-| china-standards (`openstd.samr.gov.cn`) | Public site index | 2026-11-30 | Supported · Passed |
-| china-laws (`flk.npc.gov.cn`) | Public site index | 2026-11-30 | Supported · Passed |
-| cnsa (`cnsa.gov.cn`) | Public site index | 2026-11-30 | Supported · Passed |
-| scidb (`scidb.cn`) | Public site index | 2026-11-30 | Supported · Passed |
-| ceic (`ceic.ac.cn`) | Public site index | 2026-11-30 | Supported · Passed |
-| nmefc (`nmefc.cn`) | Public site index | 2026-11-30 | Supported · Limited (request failed) |
-| hko (`hko.gov.hk`) | Public site index | 2026-11-30 | Supported · Limited (cooldown) |
+| zhihu (`zhihu.com`) | Public site index | 2026-12-07 | Supported · Passed |
+| xiaohongshu (`xiaohongshu.com`) | Public site index | 2026-12-07 | Supported · Passed |
+| weibo (`weibo.com`) | Public site index | 2026-12-07 | Supported · Passed |
+| youtube (`youtube.com`) | Public site index | 2026-12-07 | Supported · Passed |
+| bilibili (`bilibili.com`) | Public site index | 2026-12-07 | Supported · Passed |
+| reddit (`reddit.com`) | Public site index | 2026-12-07 | Supported · Passed |
+| twitter (`x.com`) | Public site index | 2026-12-07 | Supported · No hits |
+| v2ex (`v2ex.com`) | Public site index | 2026-12-07 | Supported · Passed |
+| douban (`douban.com`) | Public site index | 2026-12-07 | Supported · Passed |
+| china-data (`data.stats.gov.cn`) | Public site index | 2026-12-07 | Supported · Passed |
+| cma-data (`data.cma.cn`) | Public site index | 2026-12-07 | Supported · Passed |
+| china-weather (`weather.com.cn`) | Public site index | 2026-12-07 | Supported · Passed |
+| sse (`sse.com.cn`) | Public site index | 2026-12-07 | Supported · Passed |
+| szse (`szse.cn`) | Public site index | 2026-12-07 | Supported · Passed |
+| bse (`bse.cn`) | Public site index | 2026-12-07 | Supported · Passed |
+| china-standards (`openstd.samr.gov.cn`) | Public site index | 2026-12-07 | Supported · Passed |
+| china-laws (`flk.npc.gov.cn`) | Public site index | 2026-12-07 | Supported · Passed |
+| cnsa (`cnsa.gov.cn`) | Public site index | 2026-12-07 | Supported · Passed |
+| scidb (`scidb.cn`) | Public site index | 2026-12-07 | Supported · Passed |
+| ceic (`ceic.ac.cn`) | Public site index | 2026-12-07 | Supported · Passed |
+| nmefc (`nmefc.cn`) | Public site index | 2026-12-07 | Supported · Passed |
+| hko (`hko.gov.hk`) | Public site index | 2026-12-07 | Supported · Passed |
 
 ## Browser search
 
