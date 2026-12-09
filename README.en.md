@@ -102,7 +102,7 @@ For official documentation, the Agent can search Python, pandas, SQLAlchemy, Kub
 | General web search | 5 | Parallel Search MCP, Exa MCP, 360 HTML, Bing RSS, DuckDuckGo HTML |
 | Official documentation | 7 | Python, pandas, SQLAlchemy, MDN Web Docs, Kubernetes, Go, Rust |
 | Page reading | 3 | Native official-site reading, Jina Reader, Exa MCP |
-| Open-source projects, packages and models | 5 | GitHub, GitLab.com, npm, crates.io, Hugging Face |
+| Open-source projects, packages and models | 8 | GitHub, GitLab.com, npm, crates.io, PyPI, Packagist, NuGet, Hugging Face |
 | Research | 5 | arXiv, Crossref, Europe PMC, DataCite, Zenodo |
 | Encyclopedias, knowledge and Q&A | 3 | Wikipedia, Wikidata, Stack Exchange |
 | Books | 1 | Open Library |

@@ -100,7 +100,7 @@ Agent 会根据问题选择合适的搜索或阅读方式。你也可以说“�
 | 通用网页搜索 | 5 | Parallel Search MCP、Exa MCP、360 HTML、Bing RSS、DuckDuckGo HTML |
 | 官方文档 | 7 | Python、pandas、SQLAlchemy、MDN Web Docs、Kubernetes、Go、Rust |
 | 网页阅读 | 3 | 官方站点原生读取、Jina Reader、Exa MCP |
-| 开源项目、软件包与模型 | 5 | GitHub、GitLab.com、npm、crates.io、Hugging Face |
+| 开源项目、软件包与模型 | 8 | GitHub、GitLab.com、npm、crates.io、PyPI、Packagist、NuGet、Hugging Face |
 | 论文与科研 | 5 | arXiv、Crossref、Europe PMC、DataCite、Zenodo |
 | 百科、知识库与问答 | 3 | Wikipedia、Wikidata、Stack Exchange |
 | 图书 | 1 | Open Library |

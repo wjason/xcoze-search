@@ -1,0 +1,47 @@
+name: 新搜索源建议
+description: 提议接入新的公开 API、平台或文档索引
+title: "[source] "
+labels: ["enhancement"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        请附上官方文档链接与希望支持的能力。可先查阅 [开发计划](https://github.com/wjason/xcoze-search/blob/main/TODO.md)。
+
+        **鉴权方式说明：**「免 Key 公开 API」指无需在 xcoze 配置个人 API Key，调用服务商文档写明的匿名公开端点（仍可能限流）；「用户自备 API Key」指需在本机 setup/环境变量中配置密钥（如 DeepSeek、Tavily）。
+  - type: input
+    id: name
+    attributes:
+      label: 来源名称
+    validations:
+      required: true
+  - type: input
+    id: docs
+    attributes:
+      label: 官方文档或 API 说明 URL
+    validations:
+      required: true
+  - type: dropdown
+    id: auth
+    attributes:
+      label: 鉴权方式
+      options:
+        - 免 Key 公开 API
+        - 用户自备 API Key
+        - 公开 HTML / RSS（实验性）
+        - 需要浏览器或登录（说明限制）
+    validations:
+      required: true
+  - type: textarea
+    id: capabilities
+    attributes:
+      label: 希望支持的能力
+      description: 搜索、正文提取、日期过滤、分页、站内定向等
+    validations:
+      required: true
+  - type: textarea
+    id: use_case
+    attributes:
+      label: 典型使用场景或示例查询
+    validations:
+      required: true
