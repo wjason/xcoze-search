@@ -1,0 +1,50 @@
+name: 搜索失败或结果异常
+description: 报告搜索报错、空结果、来源不可用或输出与预期不符
+title: "[search] "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        请勿粘贴 API Key、完整配置文件或含隐私的查询。排错材料仅保留错误码、脱敏 RequestId 和必要输出。
+  - type: input
+    id: version
+    attributes:
+      label: xcoze search 版本
+      placeholder: 例如 0.10.2 或 python3 scripts/xcoze_search.py --version
+    validations:
+      required: true
+  - type: dropdown
+    id: host
+    attributes:
+      label: 运行环境
+      options:
+        - Cursor Agent Skill
+        - 本地 CLI
+        - 其他 Agent / CI
+    validations:
+      required: true
+  - type: input
+    id: command
+    attributes:
+      label: 执行的命令（脱敏后）
+      placeholder: python3 scripts/xcoze_search.py search '示例' --platform nuget
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: 期望结果
+    validations:
+      required: true
+  - type: textarea
+    id: actual
+    attributes:
+      label: 实际结果或错误信息
+    validations:
+      required: true
+  - type: textarea
+    id: extra
+    attributes:
+      label: 其他上下文（可选）
+      description: 搜索偏好、是否配置 Key、网络地区等

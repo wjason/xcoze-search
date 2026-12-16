@@ -41,6 +41,9 @@ This page lists the sources and features already integrated into xcoze search. P
 | Wikidata | Search English and Chinese entity labels and descriptions | Supported · Passed |
 | npm | Search JavaScript packages and version metadata | Supported · Passed |
 | crates.io | Search Rust packages and version metadata | Supported · Passed |
+| PyPI | Look up **exact package names** on PyPI (not global keyword search) | Supported · Passed |
+| Packagist | Search PHP Composer packages and metadata | Supported · Passed |
+| NuGet | Search .NET packages and version metadata | Supported · Passed |
 | Hugging Face | Search public model metadata | Supported · Passed |
 | gov.cn | Search China's latest-policy listing | Supported · Passed |
 | NDRC | Filter titles on the current notices page | Supported · Passed |

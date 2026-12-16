@@ -1,0 +1,8 @@
+blank_issues_enabled: true
+contact_links:
+  - name: 贡献指南
+    url: https://github.com/wjason/xcoze-search/blob/main/CONTRIBUTING.md
+    about: 提交代码、文档或新搜索源前请先阅读贡献说明
+  - name: 开发计划
+    url: https://github.com/wjason/xcoze-search/blob/main/TODO.md
+    about: 查看已规划来源与待办，避免重复提议

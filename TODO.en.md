@@ -136,5 +136,5 @@ Full-site crawling, bulk logins and challenge solving are not goals for this sta
 ## Publishing
 
 - [x] Chinese default with English switches and same-language navigation; reproducible packages and SHA-256.
-- [ ] Issue templates for setup, search failures and source proposals.
+- [x] Issue templates for setup, search failures and source proposals.
 - [ ] Marketplace-specific fields, screenshots, review and installation validation once selected.

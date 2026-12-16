@@ -803,6 +803,129 @@ class Crates(OpenSource):
         return self.rows(raw, items, count)
 
 
+class PyPI(OpenSource):
+    name, label = "pypi", "PyPI Python packages"
+    endpoint = "https://pypi.org/pypi/"
+    sites = ("pypi.org",)
+    result_kind, search_scope = "package_metadata", "pypi_exact_package_name_lookup"
+    documentation_url = "https://docs.pypi.org/api/"
+
+    def capabilities(self):
+        return {**super().capabilities(),
+                "search_scope": self.search_scope,
+                "note": "Looks up one project by exact PyPI name; not a global keyword search API."}
+
+    def build_search(self, args):
+        self.check_site(args)
+        name = args.query.strip()
+        if not name or re.search(r"\s", name) or not re.fullmatch(r"[A-Za-z0-9][A-Za-z0-9._-]*", name) or len(name) > 214:
+            raise SearchError("invalid_input",
+                              "PyPI only supports exact package names (for example requests); use another source for keyword discovery.")
+        return {"name": name}
+
+    def build_request(self, payload, key, version, *, fetch=False):
+        if fetch:
+            raise SearchError("unsupported_operation", "PyPI metadata adapter does not read file contents.")
+        package = payload["name"]
+        if not re.fullmatch(r"[A-Za-z0-9][A-Za-z0-9._-]*", package):
+            raise SearchError("invalid_input", "Invalid PyPI package name.")
+        return urllib.request.Request(self.endpoint + urllib.parse.quote(package) + "/json",
+                                      headers={"User-Agent": "xcoze-search/" + version + " (+https://github.com/wjason/xcoze-search)",
+                                               "Accept": "application/json", "Accept-Encoding": "gzip"})
+
+    def decode_response(self, raw):
+        try:
+            data = json.loads(raw)
+        except (UnicodeError, json.JSONDecodeError):
+            raise SearchError("invalid_response", "PyPI returned invalid JSON.") from None
+        if not isinstance(data.get("info"), dict) or not isinstance(data["info"].get("name"), str):
+            raise SearchError("invalid_response", "Missing PyPI project metadata.")
+        return data
+
+    def normalize(self, raw, count):
+        info = raw["info"]
+        name, version = info["name"], info.get("version")
+        if not isinstance(version, str):
+            raise SearchError("invalid_response", "Missing PyPI version.")
+        summary = info.get("summary") or ""
+        if not isinstance(summary, str):
+            raise SearchError("invalid_response", "Invalid PyPI summary.")
+        slim = {k: info[k] for k in ("name", "version", "summary", "author", "license",
+                                     "requires_python", "project_urls", "home_page") if k in info}
+        item = {**slim, "title": name + "@" + version,
+                "url": "https://pypi.org/project/" + urllib.parse.quote(name, safe="") + "/",
+                "snippet": summary, "date_semantics": "pypi_json_is_latest_version_metadata_not_publication_date"}
+        return self.rows(raw, [item], count)
+
+    def metadata(self, raw, rows, count):
+        value = super(OpenSource, self).metadata(raw, rows, count)
+        info = raw.get("info") if isinstance(raw.get("info"), dict) else {}
+        value["provider_metadata"] = {"name": info.get("name"), "version": info.get("version")}
+        return {**value, "access": "keyless", "user_api_key_used": False}
+
+
+class Packagist(OpenSource):
+    name, label = "packagist", "Packagist PHP packages"
+    endpoint = "https://packagist.org/search.json"
+    sites = ("packagist.org",)
+    result_kind, search_scope = "package_metadata", "public_php_packages"
+    documentation_url = "https://packagist.org/apidoc#search-packages"
+
+    def build_search(self, args):
+        self.check_site(args)
+        return {"q": args.query, "per_page": args.count}
+
+    def normalize(self, raw, count):
+        items = []
+        for item in record_array(raw, "results"):
+            name = item.get("name")
+            if not isinstance(name, str) or not re.fullmatch(r"[A-Za-z0-9_.-]+/[A-Za-z0-9_.-]+", name):
+                raise SearchError("invalid_response", "Invalid Packagist package name.")
+            url = item.get("url")
+            if not isinstance(url, str) or not public_url(url) or not domain_matches(url, "packagist.org"):
+                url = "https://packagist.org/packages/" + name
+            description = item.get("description") or ""
+            if not isinstance(description, str):
+                raise SearchError("invalid_response", "Invalid Packagist description.")
+            slim = {k: item[k] for k in ("name", "description", "repository", "downloads", "favers") if k in item}
+            items.append({**slim, "title": name, "url": url, "snippet": description,
+                          "date_semantics": "packagist_search_metadata_not_package_publication"})
+        return self.rows(raw, items, count)
+
+
+class NuGet(OpenSource):
+    name, label = "nuget", "NuGet .NET packages"
+    endpoint = "https://azuresearch-usnc.nuget.org/query"
+    sites = ("nuget.org",)
+    result_kind, search_scope = "package_metadata", "public_nuget_packages"
+    documentation_url = "https://learn.microsoft.com/nuget/api/search-query-service-resource"
+
+    def build_search(self, args):
+        self.check_site(args)
+        return {"q": args.query, "skip": 0, "take": args.count, "prerelease": "false", "semVerLevel": "2.0.0"}
+
+    def normalize(self, raw, count):
+        keep = ("id", "version", "description", "summary", "totalDownloads", "verified",
+                "authors", "owners", "projectUrl", "licenseUrl", "tags", "packageTypes", "registration", "iconUrl")
+        items = []
+        for item in record_array(raw, "data"):
+            package_id = item.get("id")
+            if not isinstance(package_id, str) or not package_id or len(package_id) > 128:
+                raise SearchError("invalid_response", "Invalid NuGet package id.")
+            if any(c in package_id for c in ('/', '\\', ' ')):
+                raise SearchError("invalid_response", "Invalid NuGet package id.")
+            version = item.get("version")
+            title = package_id + ("@" + version if isinstance(version, str) and version else "")
+            summary = item.get("description") or item.get("summary") or ""
+            if not isinstance(summary, str):
+                raise SearchError("invalid_response", "Invalid NuGet package description.")
+            slim = {k: item[k] for k in keep if k in item}
+            items.append({**slim, "title": title,
+                          "url": "https://www.nuget.org/packages/" + urllib.parse.quote(package_id, safe="."),
+                          "snippet": summary, "date_semantics": "registry_metadata_not_package_publication"})
+        return self.rows(raw, items, count)
+
+
 class GitLab(OpenSource):
     name, label = "gitlab", "GitLab.com public projects"
     endpoint = "https://gitlab.com/api/v4/projects"
@@ -1137,7 +1260,7 @@ class USGSEarthquakes(OpenSource):
         return self.rows(raw, items, count)
 
 
-OPEN_SOURCES = (Wikipedia(), StackExchange(), Arxiv(), Crossref(), Npm(), Crates(), GitLab(), EuropePMC(), HuggingFace(), OpenLibrary(), DataCite(), Zenodo(), Wikidata(), NasaMedia(), FederalRegister(), WorldBank(), USGSEarthquakes())
+OPEN_SOURCES = (Wikipedia(), StackExchange(), Arxiv(), Crossref(), Npm(), Crates(), PyPI(), Packagist(), NuGet(), GitLab(), EuropePMC(), HuggingFace(), OpenLibrary(), DataCite(), Zenodo(), Wikidata(), NasaMedia(), FederalRegister(), WorldBank(), USGSEarthquakes())
 
 from browser_search import Browser
 from content_sources import GovCN, CommunityReader, NDRCIndex, NationalStatisticsIndex, NationalEnergyIndex, MIITIndex, MEEIndex, MEMIndex, PBCIndex, GGZYIndex, MOFCOMIndex, CSRCIndex, CCGPIndex, CASIndex, CGSIndex, XinhuaIndex
