@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "checked_at": "2026-12-15T03:44:33+08:00",
+  "checked_at": "2026-12-21T18:56:35+08:00",
   "environment": "github-actions",
   "max_age_days": 7,
   "scope": "one public sample per action; not uptime or accuracy",
@@ -11,8 +11,8 @@
       "status": "limited",
       "count": 0,
       "attempts": 1,
-      "elapsed_ms": 1427,
-      "checked_at": "2026-12-15T03:43:05+08:00",
+      "elapsed_ms": 406,
+      "checked_at": "2026-12-21T18:55:14+08:00",
       "errors": [
         {
           "code": "http_error",
@@ -26,8 +26,8 @@
       "status": "passed",
       "count": 1,
       "attempts": 1,
-      "elapsed_ms": 344,
-      "checked_at": "2026-12-15T03:43:06+08:00",
+      "elapsed_ms": 230,
+      "checked_at": "2026-12-21T18:55:14+08:00",
       "errors": []
     },
     {
@@ -36,8 +36,8 @@
       "status": "passed",
       "count": 1,
       "attempts": 1,
-      "elapsed_ms": 148,
-      "checked_at": "2026-12-15T03:43:06+08:00",
+      "elapsed_ms": 101,
+      "checked_at": "2026-12-21T18:55:14+08:00",
       "errors": []
     },
     {
@@ -46,8 +46,8 @@
       "status": "passed",
       "count": 1,
       "attempts": 1,
-      "elapsed_ms": 434,
-      "checked_at": "2026-12-15T03:43:06+08:00",
+      "elapsed_ms": 321,
+      "checked_at": "2026-12-21T18:55:14+08:00",
       "errors": []
     },
     {
@@ -56,8 +56,8 @@
       "status": "passed",
       "count": 1,
       "attempts": 1,
-      "elapsed_ms": 2474,
-      "checked_at": "2026-12-15T03:43:09+08:00",
+      "elapsed_ms": 2165,
+      "checked_at": "2026-12-21T18:55:17+08:00",
       "errors": []
     },
     {
@@ -66,8 +66,8 @@
       "status": "passed",
       "count": 1,
       "attempts": 1,
-      "elapsed_ms": 1823,
-      "checked_at": "2026-12-15T03:43:11+08:00",
+      "elapsed_ms": 2453,
+      "checked_at": "2026-12-21T18:55:19+08:00",
       "errors": []
     },
     {
@@ -76,8 +76,8 @@
       "status": "passed",
       "count": 1,
       "attempts": 1,
-      "elapsed_ms": 2064,
-      "checked_at": "2026-12-15T03:43:13+08:00",
+      "elapsed_ms": 1663,
+      "checked_at": "2026-12-21T18:55:21+08:00",
       "errors": []
     },
     {
@@ -86,8 +86,8 @@
       "status": "passed",
       "count": 1,
       "attempts": 1,
-      "elapsed_ms": 1751,
-      "checked_at": "2026-12-15T03:43:14+08:00",
+      "elapsed_ms": 1360,
+      "checked_at": "2026-12-21T18:55:22+08:00",
       "errors": []
     },
     {
@@ -96,8 +96,8 @@
       "status": "passed",
       "count": 1,
       "attempts": 1,
-      "elapsed_ms": 1629,
-      "checked_at": "2026-12-15T03:43:16+08:00",
+      "elapsed_ms": 1484,
+      "checked_at": "2026-12-21T18:55:23+08:00",
       "errors": []
     },
     {
@@ -106,24 +106,19 @@
       "status": "passed",
       "count": 1,
       "attempts": 1,
-      "elapsed_ms": 945,
-      "checked_at": "2026-12-15T03:43:17+08:00",
+      "elapsed_ms": 1219,
+      "checked_at": "2026-12-21T18:55:25+08:00",
       "errors": []
     },
     {
       "kind": "search",
       "id": "csg-search",
-      "status": "limited",
-      "count": 0,
+      "status": "passed",
+      "count": 1,
       "attempts": 1,
-      "elapsed_ms": 8555,
-      "checked_at": "2026-12-15T03:43:26+08:00",
-      "errors": [
-        {
-          "code": "network_error",
-          "http_status": null
-        }
-      ]
+      "elapsed_ms": 8242,
+      "checked_at": "2026-12-21T18:55:33+08:00",
+      "errors": []
     },
     {
       "kind": "search",
@@ -131,8 +126,8 @@
       "status": "limited",
       "count": 0,
       "attempts": 1,
-      "elapsed_ms": 114,
-      "checked_at": "2026-12-15T03:43:26+08:00",
+      "elapsed_ms": 129,
+      "checked_at": "2026-12-21T18:55:33+08:00",
       "errors": [
         {
           "code": "irrelevant_results",
@@ -146,8 +141,8 @@
       "status": "limited",
       "count": 0,
       "attempts": 1,
-      "elapsed_ms": 132,
-      "checked_at": "2026-12-15T03:43:26+08:00",
+      "elapsed_ms": 127,
+      "checked_at": "2026-12-21T18:55:33+08:00",
       "errors": [
         {
           "code": "access_challenge",
@@ -161,8 +156,8 @@
       "status": "passed",
       "count": 1,
       "attempts": 1,
-      "elapsed_ms": 199,
-      "checked_at": "2026-12-15T03:43:26+08:00",
+      "elapsed_ms": 190,
+      "checked_at": "2026-12-21T18:55:33+08:00",
       "errors": []
     },
     {
@@ -171,8 +166,8 @@
       "status": "passed",
       "count": 1,
       "attempts": 1,
-      "elapsed_ms": 626,
-      "checked_at": "2026-12-15T03:43:27+08:00",
+      "elapsed_ms": 486,
+      "checked_at": "2026-12-21T18:55:34+08:00",
       "errors": []
     },
     {
@@ -181,8 +176,8 @@
       "status": "passed",
       "count": 1,
       "attempts": 1,
-      "elapsed_ms": 261,
-      "checked_at": "2026-12-15T03:43:27+08:00",
+      "elapsed_ms": 249,
+      "checked_at": "2026-12-21T18:55:34+08:00",
       "errors": []
     },
     {
@@ -191,8 +186,8 @@
       "status": "passed",
       "count": 1,
       "attempts": 1,
-      "elapsed_ms": 235,
-      "checked_at": "2026-12-15T03:43:27+08:00",
+      "elapsed_ms": 347,
+      "checked_at": "2026-12-21T18:55:34+08:00",
       "errors": []
     },
     {
@@ -201,8 +196,8 @@
       "status": "passed",
       "count": 1,
       "attempts": 1,
-      "elapsed_ms": 305,
-      "checked_at": "2026-12-15T03:43:27+08:00",
+      "elapsed_ms": 345,
+      "checked_at": "2026-12-21T18:55:35+08:00",
       "errors": []
     },
     {
@@ -211,8 +206,8 @@
       "status": "passed",
       "count": 1,
       "attempts": 1,
-      "elapsed_ms": 139,
-      "checked_at": "2026-12-15T03:43:28+08:00",
+      "elapsed_ms": 174,
+      "checked_at": "2026-12-21T18:55:35+08:00",
       "errors": []
     },
     {
@@ -221,8 +216,8 @@
       "status": "passed",
       "count": 1,
       "attempts": 1,
-      "elapsed_ms": 442,
-      "checked_at": "2026-12-15T03:43:28+08:00",
+      "elapsed_ms": 399,
+      "checked_at": "2026-12-21T18:55:35+08:00",
       "errors": []
     },
     {
@@ -231,8 +226,8 @@
       "status": "passed",
       "count": 1,
       "attempts": 1,
-      "elapsed_ms": 329,
-      "checked_at": "2026-12-15T03:43:28+08:00",
+      "elapsed_ms": 1598,
+      "checked_at": "2026-12-21T18:55:37+08:00",
       "errors": []
     },
     {
@@ -241,8 +236,8 @@
       "status": "passed",
       "count": 1,
       "attempts": 1,
-      "elapsed_ms": 168,
-      "checked_at": "2026-12-15T03:43:29+08:00",
+      "elapsed_ms": 475,
+      "checked_at": "2026-12-21T18:55:37+08:00",
       "errors": []
     },
     {
@@ -251,8 +246,8 @@
       "status": "passed",
       "count": 1,
       "attempts": 1,
-      "elapsed_ms": 442,
-      "checked_at": "2026-12-15T03:43:29+08:00",
+      "elapsed_ms": 453,
+      "checked_at": "2026-12-21T18:55:38+08:00",
       "errors": []
     },
     {
@@ -261,8 +256,8 @@
       "status": "passed",
       "count": 1,
       "attempts": 1,
-      "elapsed_ms": 943,
-      "checked_at": "2026-12-15T03:43:30+08:00",
+      "elapsed_ms": 1260,
+      "checked_at": "2026-12-21T18:55:39+08:00",
       "errors": []
     },
     {
@@ -271,8 +266,8 @@
       "status": "passed",
       "count": 1,
       "attempts": 1,
-      "elapsed_ms": 1186,
-      "checked_at": "2026-12-15T03:43:31+08:00",
+      "elapsed_ms": 4069,
+      "checked_at": "2026-12-21T18:55:43+08:00",
       "errors": []
     },
     {
@@ -281,8 +276,8 @@
       "status": "passed",
       "count": 1,
       "attempts": 1,
-      "elapsed_ms": 138,
-      "checked_at": "2026-12-15T03:43:31+08:00",
+      "elapsed_ms": 161,
+      "checked_at": "2026-12-21T18:55:43+08:00",
       "errors": []
     },
     {
@@ -291,8 +286,8 @@
       "status": "passed",
       "count": 1,
       "attempts": 1,
-      "elapsed_ms": 2008,
-      "checked_at": "2026-12-15T03:43:33+08:00",
+      "elapsed_ms": 477,
+      "checked_at": "2026-12-21T18:55:44+08:00",
       "errors": []
     },
     {
@@ -301,8 +296,8 @@
       "status": "passed",
       "count": 1,
       "attempts": 1,
-      "elapsed_ms": 625,
-      "checked_at": "2026-12-15T03:43:34+08:00",
+      "elapsed_ms": 4750,
+      "checked_at": "2026-12-21T18:55:49+08:00",
       "errors": []
     },
     {
@@ -311,8 +306,8 @@
       "status": "passed",
       "count": 1,
       "attempts": 1,
-      "elapsed_ms": 1153,
-      "checked_at": "2026-12-15T03:43:35+08:00",
+      "elapsed_ms": 1678,
+      "checked_at": "2026-12-21T18:55:50+08:00",
       "errors": []
     },
     {
@@ -321,8 +316,8 @@
       "status": "passed",
       "count": 1,
       "attempts": 1,
-      "elapsed_ms": 215,
-      "checked_at": "2026-12-15T03:43:35+08:00",
+      "elapsed_ms": 301,
+      "checked_at": "2026-12-21T18:55:51+08:00",
       "errors": []
     },
     {
@@ -331,8 +326,8 @@
       "status": "passed",
       "count": 1,
       "attempts": 1,
-      "elapsed_ms": 177,
-      "checked_at": "2026-12-15T03:43:35+08:00",
+      "elapsed_ms": 384,
+      "checked_at": "2026-12-21T18:55:51+08:00",
       "errors": []
     },
     {
@@ -341,24 +336,19 @@
       "status": "passed",
       "count": 1,
       "attempts": 1,
-      "elapsed_ms": 453,
-      "checked_at": "2026-12-15T03:43:36+08:00",
+      "elapsed_ms": 267,
+      "checked_at": "2026-12-21T18:55:51+08:00",
       "errors": []
     },
     {
       "kind": "search",
       "id": "worldbank",
-      "status": "limited",
-      "count": 0,
+      "status": "passed",
+      "count": 1,
       "attempts": 1,
-      "elapsed_ms": 8048,
-      "checked_at": "2026-12-15T03:43:44+08:00",
-      "errors": [
-        {
-          "code": "network_error",
-          "http_status": null
-        }
-      ]
+      "elapsed_ms": 376,
+      "checked_at": "2026-12-21T18:55:52+08:00",
+      "errors": []
     },
     {
       "kind": "search",
@@ -366,8 +356,8 @@
       "status": "passed",
       "count": 1,
       "attempts": 1,
-      "elapsed_ms": 52,
-      "checked_at": "2026-12-15T03:43:44+08:00",
+      "elapsed_ms": 81,
+      "checked_at": "2026-12-21T18:55:52+08:00",
       "errors": []
     },
     {
@@ -376,8 +366,8 @@
       "status": "passed",
       "count": 1,
       "attempts": 1,
-      "elapsed_ms": 1307,
-      "checked_at": "2026-12-15T03:43:45+08:00",
+      "elapsed_ms": 750,
+      "checked_at": "2026-12-21T18:55:52+08:00",
       "errors": []
     },
     {
@@ -386,8 +376,8 @@
       "status": "passed",
       "count": 1,
       "attempts": 1,
-      "elapsed_ms": 1282,
-      "checked_at": "2026-12-15T03:43:47+08:00",
+      "elapsed_ms": 702,
+      "checked_at": "2026-12-21T18:55:53+08:00",
       "errors": []
     },
     {
@@ -396,8 +386,8 @@
       "status": "passed",
       "count": 1,
       "attempts": 1,
-      "elapsed_ms": 2817,
-      "checked_at": "2026-12-15T03:43:49+08:00",
+      "elapsed_ms": 2483,
+      "checked_at": "2026-12-21T18:55:56+08:00",
       "errors": []
     },
     {
@@ -406,8 +396,8 @@
       "status": "passed",
       "count": 1,
       "attempts": 1,
-      "elapsed_ms": 312,
-      "checked_at": "2026-12-15T03:43:50+08:00",
+      "elapsed_ms": 667,
+      "checked_at": "2026-12-21T18:55:56+08:00",
       "errors": []
     },
     {
@@ -416,8 +406,8 @@
       "status": "passed",
       "count": 1,
       "attempts": 1,
-      "elapsed_ms": 1526,
-      "checked_at": "2026-12-15T03:43:51+08:00",
+      "elapsed_ms": 1529,
+      "checked_at": "2026-12-21T18:55:58+08:00",
       "errors": []
     },
     {
@@ -426,8 +416,8 @@
       "status": "passed",
       "count": 1,
       "attempts": 1,
-      "elapsed_ms": 1217,
-      "checked_at": "2026-12-15T03:43:52+08:00",
+      "elapsed_ms": 916,
+      "checked_at": "2026-12-21T18:55:59+08:00",
       "errors": []
     },
     {
@@ -436,8 +426,8 @@
       "status": "empty",
       "count": 0,
       "attempts": 1,
-      "elapsed_ms": 1173,
-      "checked_at": "2026-12-15T03:43:54+08:00",
+      "elapsed_ms": 1354,
+      "checked_at": "2026-12-21T18:56:00+08:00",
       "errors": []
     },
     {
@@ -446,18 +436,18 @@
       "status": "passed",
       "count": 1,
       "attempts": 1,
-      "elapsed_ms": 1346,
-      "checked_at": "2026-12-15T03:43:55+08:00",
+      "elapsed_ms": 2659,
+      "checked_at": "2026-12-21T18:56:03+08:00",
       "errors": []
     },
     {
       "kind": "search",
       "id": "ggzy",
-      "status": "empty",
-      "count": 0,
+      "status": "passed",
+      "count": 1,
       "attempts": 1,
-      "elapsed_ms": 1148,
-      "checked_at": "2026-12-15T03:43:56+08:00",
+      "elapsed_ms": 1030,
+      "checked_at": "2026-12-21T18:56:04+08:00",
       "errors": []
     },
     {
@@ -466,8 +456,8 @@
       "status": "passed",
       "count": 1,
       "attempts": 1,
-      "elapsed_ms": 1014,
-      "checked_at": "2026-12-15T03:43:57+08:00",
+      "elapsed_ms": 1256,
+      "checked_at": "2026-12-21T18:56:05+08:00",
       "errors": []
     },
     {
@@ -476,8 +466,8 @@
       "status": "passed",
       "count": 1,
       "attempts": 1,
-      "elapsed_ms": 1508,
-      "checked_at": "2026-12-15T03:43:59+08:00",
+      "elapsed_ms": 1873,
+      "checked_at": "2026-12-21T18:56:07+08:00",
       "errors": []
     },
     {
@@ -486,8 +476,8 @@
       "status": "limited",
       "count": 0,
       "attempts": 1,
-      "elapsed_ms": 1118,
-      "checked_at": "2026-12-15T03:44:00+08:00",
+      "elapsed_ms": 780,
+      "checked_at": "2026-12-21T18:56:08+08:00",
       "errors": [
         {
           "code": "http_error",
@@ -501,8 +491,8 @@
       "status": "passed",
       "count": 1,
       "attempts": 1,
-      "elapsed_ms": 1815,
-      "checked_at": "2026-12-15T03:44:02+08:00",
+      "elapsed_ms": 2600,
+      "checked_at": "2026-12-21T18:56:10+08:00",
       "errors": []
     },
     {
@@ -511,8 +501,8 @@
       "status": "passed",
       "count": 1,
       "attempts": 1,
-      "elapsed_ms": 1321,
-      "checked_at": "2026-12-15T03:44:03+08:00",
+      "elapsed_ms": 1000,
+      "checked_at": "2026-12-21T18:56:11+08:00",
       "errors": []
     },
     {
@@ -521,8 +511,8 @@
       "status": "passed",
       "count": 1,
       "attempts": 1,
-      "elapsed_ms": 451,
-      "checked_at": "2026-12-15T03:44:03+08:00",
+      "elapsed_ms": 583,
+      "checked_at": "2026-12-21T18:56:12+08:00",
       "errors": []
     },
     {
@@ -531,8 +521,8 @@
       "status": "passed",
       "count": 1,
       "attempts": 1,
-      "elapsed_ms": 425,
-      "checked_at": "2026-12-15T03:44:04+08:00",
+      "elapsed_ms": 249,
+      "checked_at": "2026-12-21T18:56:12+08:00",
       "errors": []
     },
     {
@@ -541,8 +531,8 @@
       "status": "passed",
       "count": 1,
       "attempts": 1,
-      "elapsed_ms": 1099,
-      "checked_at": "2026-12-15T03:44:05+08:00",
+      "elapsed_ms": 1002,
+      "checked_at": "2026-12-21T18:56:13+08:00",
       "errors": []
     },
     {
@@ -551,8 +541,8 @@
       "status": "passed",
       "count": 1,
       "attempts": 1,
-      "elapsed_ms": 292,
-      "checked_at": "2026-12-15T03:44:05+08:00",
+      "elapsed_ms": 294,
+      "checked_at": "2026-12-21T18:56:13+08:00",
       "errors": []
     },
     {
@@ -561,8 +551,8 @@
       "status": "passed",
       "count": 1,
       "attempts": 1,
-      "elapsed_ms": 412,
-      "checked_at": "2026-12-15T03:44:06+08:00",
+      "elapsed_ms": 425,
+      "checked_at": "2026-12-21T18:56:14+08:00",
       "errors": []
     },
     {
@@ -571,8 +561,8 @@
       "status": "passed",
       "count": 1,
       "attempts": 1,
-      "elapsed_ms": 99,
-      "checked_at": "2026-12-15T03:44:06+08:00",
+      "elapsed_ms": 111,
+      "checked_at": "2026-12-21T18:56:14+08:00",
       "errors": []
     },
     {
@@ -581,8 +571,8 @@
       "status": "passed",
       "count": 1,
       "attempts": 1,
-      "elapsed_ms": 2159,
-      "checked_at": "2026-12-15T03:44:08+08:00",
+      "elapsed_ms": 1212,
+      "checked_at": "2026-12-21T18:56:15+08:00",
       "errors": []
     },
     {
@@ -591,8 +581,8 @@
       "status": "passed",
       "count": 1,
       "attempts": 1,
-      "elapsed_ms": 496,
-      "checked_at": "2026-12-15T03:44:08+08:00",
+      "elapsed_ms": 153,
+      "checked_at": "2026-12-21T18:56:16+08:00",
       "errors": []
     },
     {
@@ -601,8 +591,8 @@
       "status": "passed",
       "count": 1,
       "attempts": 1,
-      "elapsed_ms": 402,
-      "checked_at": "2026-12-15T03:44:09+08:00",
+      "elapsed_ms": 477,
+      "checked_at": "2026-12-21T18:56:16+08:00",
       "errors": []
     },
     {
@@ -611,8 +601,8 @@
       "status": "passed",
       "count": 1,
       "attempts": 1,
-      "elapsed_ms": 622,
-      "checked_at": "2026-12-15T03:44:09+08:00",
+      "elapsed_ms": 393,
+      "checked_at": "2026-12-21T18:56:16+08:00",
       "errors": []
     },
     {
@@ -621,8 +611,8 @@
       "status": "passed",
       "count": 1,
       "attempts": 1,
-      "elapsed_ms": 582,
-      "checked_at": "2026-12-15T03:44:10+08:00",
+      "elapsed_ms": 1050,
+      "checked_at": "2026-12-21T18:56:17+08:00",
       "errors": []
     },
     {
@@ -631,8 +621,8 @@
       "status": "passed",
       "count": 1,
       "attempts": 1,
-      "elapsed_ms": 175,
-      "checked_at": "2026-12-15T03:44:10+08:00",
+      "elapsed_ms": 123,
+      "checked_at": "2026-12-21T18:56:18+08:00",
       "errors": []
     },
     {
@@ -641,24 +631,19 @@
       "status": "passed",
       "count": 1,
       "attempts": 1,
-      "elapsed_ms": 220,
-      "checked_at": "2026-12-15T03:44:10+08:00",
+      "elapsed_ms": 178,
+      "checked_at": "2026-12-21T18:56:18+08:00",
       "errors": []
     },
     {
       "kind": "fetch",
       "id": "github",
-      "status": "limited",
-      "count": 0,
+      "status": "passed",
+      "count": 1,
       "attempts": 1,
-      "elapsed_ms": 59,
-      "checked_at": "2026-12-15T03:44:10+08:00",
-      "errors": [
-        {
-          "code": "http_error",
-          "http_status": 403
-        }
-      ]
+      "elapsed_ms": 231,
+      "checked_at": "2026-12-21T18:56:18+08:00",
+      "errors": []
     },
     {
       "kind": "fetch",
@@ -666,24 +651,19 @@
       "status": "passed",
       "count": 1,
       "attempts": 1,
-      "elapsed_ms": 168,
-      "checked_at": "2026-12-15T03:44:11+08:00",
+      "elapsed_ms": 161,
+      "checked_at": "2026-12-21T18:56:18+08:00",
       "errors": []
     },
     {
       "kind": "fetch",
       "id": "jina",
-      "status": "limited",
-      "count": 0,
+      "status": "passed",
+      "count": 1,
       "attempts": 1,
-      "elapsed_ms": 208,
-      "checked_at": "2026-12-15T03:44:11+08:00",
-      "errors": [
-        {
-          "code": "http_error",
-          "http_status": 401
-        }
-      ]
+      "elapsed_ms": 559,
+      "checked_at": "2026-12-21T18:56:19+08:00",
+      "errors": []
     },
     {
       "kind": "fetch",
@@ -691,8 +671,8 @@
       "status": "passed",
       "count": 1,
       "attempts": 1,
-      "elapsed_ms": 83,
-      "checked_at": "2026-12-15T03:44:11+08:00",
+      "elapsed_ms": 96,
+      "checked_at": "2026-12-21T18:56:19+08:00",
       "errors": []
     },
     {
@@ -701,8 +681,8 @@
       "status": "passed",
       "count": 1,
       "attempts": 1,
-      "elapsed_ms": 96,
-      "checked_at": "2026-12-15T03:44:11+08:00",
+      "elapsed_ms": 180,
+      "checked_at": "2026-12-21T18:56:19+08:00",
       "errors": []
     },
     {
@@ -711,8 +691,8 @@
       "status": "passed",
       "count": 1,
       "attempts": 1,
-      "elapsed_ms": 143,
-      "checked_at": "2026-12-15T03:44:11+08:00",
+      "elapsed_ms": 190,
+      "checked_at": "2026-12-21T18:56:19+08:00",
       "errors": []
     },
     {
@@ -721,8 +701,8 @@
       "status": "limited",
       "count": 0,
       "attempts": 1,
-      "elapsed_ms": 169,
-      "checked_at": "2026-12-15T03:44:11+08:00",
+      "elapsed_ms": 75,
+      "checked_at": "2026-12-21T18:56:19+08:00",
       "errors": [
         {
           "code": "extraction_failed",
@@ -736,8 +716,8 @@
       "status": "passed",
       "count": 1,
       "attempts": 1,
-      "elapsed_ms": 690,
-      "checked_at": "2026-12-15T03:44:12+08:00",
+      "elapsed_ms": 642,
+      "checked_at": "2026-12-21T18:56:20+08:00",
       "errors": []
     },
     {
@@ -746,8 +726,8 @@
       "status": "passed",
       "count": 1,
       "attempts": 1,
-      "elapsed_ms": 1114,
-      "checked_at": "2026-12-15T03:44:13+08:00",
+      "elapsed_ms": 958,
+      "checked_at": "2026-12-21T18:56:21+08:00",
       "errors": []
     },
     {
@@ -756,8 +736,8 @@
       "status": "passed",
       "count": 1,
       "attempts": 1,
-      "elapsed_ms": 888,
-      "checked_at": "2026-12-15T03:44:14+08:00",
+      "elapsed_ms": 1009,
+      "checked_at": "2026-12-21T18:56:22+08:00",
       "errors": []
     },
     {
@@ -766,8 +746,8 @@
       "status": "passed",
       "count": 1,
       "attempts": 1,
-      "elapsed_ms": 1016,
-      "checked_at": "2026-12-15T03:44:15+08:00",
+      "elapsed_ms": 1040,
+      "checked_at": "2026-12-21T18:56:23+08:00",
       "errors": []
     },
     {
@@ -776,18 +756,18 @@
       "status": "passed",
       "count": 1,
       "attempts": 1,
-      "elapsed_ms": 992,
-      "checked_at": "2026-12-15T03:44:16+08:00",
+      "elapsed_ms": 996,
+      "checked_at": "2026-12-21T18:56:24+08:00",
       "errors": []
     },
     {
       "kind": "scope",
       "id": "reddit",
-      "status": "passed",
-      "count": 1,
+      "status": "empty",
+      "count": 0,
       "attempts": 1,
-      "elapsed_ms": 967,
-      "checked_at": "2026-12-15T03:44:17+08:00",
+      "elapsed_ms": 1039,
+      "checked_at": "2026-12-21T18:56:25+08:00",
       "errors": []
     },
     {
@@ -796,8 +776,8 @@
       "status": "empty",
       "count": 0,
       "attempts": 1,
-      "elapsed_ms": 1060,
-      "checked_at": "2026-12-15T03:44:18+08:00",
+      "elapsed_ms": 1048,
+      "checked_at": "2026-12-21T18:56:26+08:00",
       "errors": []
     },
     {
@@ -806,8 +786,8 @@
       "status": "passed",
       "count": 1,
       "attempts": 1,
-      "elapsed_ms": 964,
-      "checked_at": "2026-12-15T03:44:19+08:00",
+      "elapsed_ms": 903,
+      "checked_at": "2026-12-21T18:56:27+08:00",
       "errors": []
     },
     {
@@ -817,7 +797,7 @@
       "count": 1,
       "attempts": 1,
       "elapsed_ms": 1043,
-      "checked_at": "2026-12-15T03:44:20+08:00",
+      "checked_at": "2026-12-21T18:56:28+08:00",
       "errors": []
     },
     {
@@ -826,8 +806,8 @@
       "status": "passed",
       "count": 1,
       "attempts": 1,
-      "elapsed_ms": 941,
-      "checked_at": "2026-12-15T03:44:21+08:00",
+      "elapsed_ms": 905,
+      "checked_at": "2026-12-21T18:56:29+08:00",
       "errors": []
     },
     {
@@ -836,8 +816,8 @@
       "status": "passed",
       "count": 1,
       "attempts": 1,
-      "elapsed_ms": 982,
-      "checked_at": "2026-12-15T03:44:22+08:00",
+      "elapsed_ms": 1016,
+      "checked_at": "2026-12-21T18:56:30+08:00",
       "errors": []
     },
     {
@@ -846,8 +826,8 @@
       "status": "passed",
       "count": 1,
       "attempts": 1,
-      "elapsed_ms": 1031,
-      "checked_at": "2026-12-15T03:44:23+08:00",
+      "elapsed_ms": 1009,
+      "checked_at": "2026-12-21T18:56:31+08:00",
       "errors": []
     },
     {
@@ -856,8 +836,8 @@
       "status": "passed",
       "count": 1,
       "attempts": 1,
-      "elapsed_ms": 973,
-      "checked_at": "2026-12-15T03:44:24+08:00",
+      "elapsed_ms": 1005,
+      "checked_at": "2026-12-21T18:56:32+08:00",
       "errors": []
     },
     {
@@ -866,8 +846,8 @@
       "status": "passed",
       "count": 1,
       "attempts": 1,
-      "elapsed_ms": 1015,
-      "checked_at": "2026-12-15T03:44:25+08:00",
+      "elapsed_ms": 959,
+      "checked_at": "2026-12-21T18:56:33+08:00",
       "errors": []
     },
     {
@@ -876,79 +856,114 @@
       "status": "passed",
       "count": 1,
       "attempts": 1,
-      "elapsed_ms": 978,
-      "checked_at": "2026-12-15T03:44:26+08:00",
+      "elapsed_ms": 988,
+      "checked_at": "2026-12-21T18:56:34+08:00",
       "errors": []
     },
     {
       "kind": "scope",
       "id": "china-standards",
-      "status": "passed",
-      "count": 1,
+      "status": "limited",
+      "count": 0,
       "attempts": 1,
-      "elapsed_ms": 1043,
-      "checked_at": "2026-12-15T03:44:27+08:00",
-      "errors": []
+      "elapsed_ms": 925,
+      "checked_at": "2026-12-21T18:56:35+08:00",
+      "errors": [
+        {
+          "code": "source_rate_limited",
+          "http_status": null
+        }
+      ]
     },
     {
       "kind": "scope",
       "id": "china-laws",
-      "status": "passed",
-      "count": 1,
-      "attempts": 1,
-      "elapsed_ms": 988,
-      "checked_at": "2026-12-15T03:44:28+08:00",
-      "errors": []
+      "status": "limited",
+      "count": 0,
+      "attempts": 0,
+      "elapsed_ms": 7,
+      "checked_at": "2026-12-21T18:56:35+08:00",
+      "errors": [
+        {
+          "code": "source_cooldown",
+          "http_status": null
+        }
+      ]
     },
     {
       "kind": "scope",
       "id": "cnsa",
-      "status": "passed",
-      "count": 1,
-      "attempts": 1,
-      "elapsed_ms": 960,
-      "checked_at": "2026-12-15T03:44:29+08:00",
-      "errors": []
+      "status": "limited",
+      "count": 0,
+      "attempts": 0,
+      "elapsed_ms": 6,
+      "checked_at": "2026-12-21T18:56:35+08:00",
+      "errors": [
+        {
+          "code": "source_cooldown",
+          "http_status": null
+        }
+      ]
     },
     {
       "kind": "scope",
       "id": "scidb",
-      "status": "passed",
-      "count": 1,
-      "attempts": 1,
-      "elapsed_ms": 1005,
-      "checked_at": "2026-12-15T03:44:30+08:00",
-      "errors": []
+      "status": "limited",
+      "count": 0,
+      "attempts": 0,
+      "elapsed_ms": 8,
+      "checked_at": "2026-12-21T18:56:35+08:00",
+      "errors": [
+        {
+          "code": "source_cooldown",
+          "http_status": null
+        }
+      ]
     },
     {
       "kind": "scope",
       "id": "ceic",
-      "status": "passed",
-      "count": 1,
-      "attempts": 1,
-      "elapsed_ms": 1006,
-      "checked_at": "2026-12-15T03:44:31+08:00",
-      "errors": []
+      "status": "limited",
+      "count": 0,
+      "attempts": 0,
+      "elapsed_ms": 7,
+      "checked_at": "2026-12-21T18:56:35+08:00",
+      "errors": [
+        {
+          "code": "source_cooldown",
+          "http_status": null
+        }
+      ]
     },
     {
       "kind": "scope",
       "id": "nmefc",
-      "status": "passed",
-      "count": 1,
-      "attempts": 1,
-      "elapsed_ms": 1020,
-      "checked_at": "2026-12-15T03:44:32+08:00",
-      "errors": []
+      "status": "limited",
+      "count": 0,
+      "attempts": 0,
+      "elapsed_ms": 7,
+      "checked_at": "2026-12-21T18:56:35+08:00",
+      "errors": [
+        {
+          "code": "source_cooldown",
+          "http_status": null
+        }
+      ]
     },
     {
       "kind": "scope",
       "id": "hko",
-      "status": "passed",
-      "count": 1,
-      "attempts": 1,
-      "elapsed_ms": 988,
-      "checked_at": "2026-12-15T03:44:33+08:00",
-      "errors": []
+      "status": "limited",
+      "count": 0,
+      "attempts": 0,
+      "elapsed_ms": 7,
+      "checked_at": "2026-12-21T18:56:35+08:00",
+      "errors": [
+        {
+          "code": "source_cooldown",
+          "http_status": null
+        }
+      ]
     }
   ]
 }
